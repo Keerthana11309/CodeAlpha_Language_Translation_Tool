@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Language Translator - CodeAlpha</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Language Translator</h2>
+        
+        <div class="wrapper">
+            <div class="text-input">
+                <textarea class="from-text" placeholder="Enter text here..."></textarea>
+                <textarea class="to-text" placeholder="Translation will appear here..." readonly></textarea>
+            </div>
+            
+            <div class="controls">
+                <div class="row from">
+                    <select id="from-lang">
+                        <option value="en-GB">English</option>
+                        <option value="te-IN">Telugu</option>
+                        <option value="hi-IN">Hindi</option>
+                        <option value="es-ES">Spanish</option>
+                        <option value="fr-FR">French</option>
+                    </select>
+                    <div class="icons">
+                        <i id="from-speak" class="fas fa-volume-up" title="Listen"></i>
+                        <i id="from-copy" class="fas fa-copy" title="Copy"></i>
+                    </div>
+                </div>
+                
+                <div class="row to">
+                    <select id="to-lang">
+                        <option value="te-IN">Telugu</option>
+                        <option value="en-GB">English</option>
+                        <option value="hi-IN">Hindi</option>
+                        <option value="es-ES">Spanish</option>
+                        <option value="fr-FR">French</option>
+                    </select>
+                    <div class="icons">
+                        <i id="to-speak" class="fas fa-volume-up" title="Listen"></i>
+                        <i id="to-copy" class="fas fa-copy" title="Copy"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <button id="translate-btn">Translate Text</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
